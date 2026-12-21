@@ -69,7 +69,9 @@ const PROJECTS = [
     tag: "Marriage",
     title: "Married my Best Friend",
     date: "2019-05",
-    description: "And many years later she's still the greatest thing to ever happen to me",
+    cover: "../images/projects/wedding1.webp",
+    images: ["../images/projects/wedding2.webp", "../images/projects/wedding3.webp", "../images/projects/wedding4.webp"],
+    description: "And many years later she's still the greatest thing to ever happen to me. As a DIY-focused couple Virginia and I felt that producing loads of the decor and 'stuff' needed for our wedding would be a great way to communicate who we were to our friends and family. It also was a great way to save so much money. Among other things, I created table runners, charcuterie boards, wooden table numbers, a photo backdrop, an EL wire sign, a ceremony backdrop (with a huge time-saving assist from my dad), and GoPro cages that were passed around.",
   },
   {
     title: "Urbangrl Renovations",
@@ -80,10 +82,16 @@ const PROJECTS = [
   {
     title: "Set Design for Seussical",
     date: "2018-10",
-    cover: "../images/projects/project-six.webp",
-    images: ["../images/projects/project-six-2.webp"],
+    cover: "../images/projects/seussical1.webp",
+    images: ["../images/projects/seussical2.webp", "../images/projects/seussical3.webp", "../images/projects/seussical4.webp"],
     description: "A whimsical build for a primary school production of Seussical.",
     links: [{ label: "Write-up", url: "#" }],
+  },
+  {
+    title: "Apartment Upgrades",
+    date: "2018-09",
+    cover: "../images/projects/firststreet1.webp",
+    description: "Our beloved Loft apartment was being sold as a Condo, and for much more than we could afford. As a result we moved a short distance away and worked to make our new space feel more like the old one. In hindsight, this is pretty silly- because it was only a couple months before a decision to move to China. Building this window shelf wasn't so bad, but painting the cabinets in the Kitchen and bathrooms probably didn't need to happen.",
   },
   {
     title: "Camel City Sound Studio Buildout",
