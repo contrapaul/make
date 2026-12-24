@@ -289,4 +289,16 @@ const PROJECTS = [
     cover: "../images/projects/jacketmar2013.webp",
     description: "My first sewing machine project. Fleece knit material and a broadcloth liner- not a great combo, but featured an assymetrical zip and a novel 'X' pattern integrating pockets.",
   },
+  {
+    title: "Tabletop Terrain",
+    date: "2003-11",
+    cover: "../images/projects/lotrsbg.webp",
+    description: "My parents gave me the Two Towers starter set for the Lord of the Rings Strategy Battle Game on Christmas 2002. Much of 2003 was spent building terrain, painting models, and rolling dice. I'm not entirely sure who's in the middle of the photo, but that's me on the right- with terrible half-bleached hair, and my brother is on the left. There's a lot of hot glue, foamboard, and spray paint among the models on that table.",
+  },
+  {
+    title: "First Proper Costume",
+    date: "2003-10",
+    cover: "../images/projects/rohan.webp",
+    description: "Halloween 2003 was 34 days ahead of Return of the King's release date, and I couldn't possibly have been more excited. I created a rider of rohan costume (with some sewing help from mom). I modified a plastic construction helmet, made a faux-enamel brooch, forged a wooden sword, and cobbled together other bits and pieces. If you didn't know that I was homeschooled, you do now!",
+  },
 ];
